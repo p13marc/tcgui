@@ -8,8 +8,8 @@ members = [
 
 [workspace.dependencies]
 # Shared dependencies
-zenkey = "0.8"
-zenkey-build = "0.8"
+zenkey = "0.26"
+zenkey-build = "0.26"
 zblob = "0.3.0"
 zenoh = { version = "1.10", features = ["unstable"] }
 zenoh-ext = { version = "1.10", features = ["unstable"] }
@@ -27,7 +27,7 @@ ulid = "3"
 
 # Backend-specific dependencies
 futures-util = "0.3"
-nlink = { version = "0.26", features = ["full"] }
+nlink = { version = "0.33", features = ["full"] }
 
 # Frontend-specific dependencies
 iced = { version = "0.14", features = ["tokio", "debug", "time-travel", "advanced", "sipper", "canvas", "svg"] }

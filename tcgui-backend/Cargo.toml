@@ -56,10 +56,10 @@ dirs = "7"
 regex = { workspace = true }
 
 # Container runtime API (Docker/Podman compatible)
-bollard = "0.21"
+bollard = "0.22"
 
 # Linux system calls (namespace operations)
-nix = { version = "0.31", features = ["sched", "fs"] }
+nix = { version = "0.32", features = ["sched", "fs"] }
 ulid = { workspace = true }
 
 [dev-dependencies]
